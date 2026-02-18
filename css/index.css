@@ -1,0 +1,84 @@
+
+@keyframes animation {
+    
+    0% {
+        transform: translateY(0rem);
+        border-radius: 50%;
+        background-color: darkcyan;
+    }
+
+    25% {
+
+        transform: translateY(5rem);
+        border-radius: 50%;
+        background-color: darkcyan;
+    }
+
+    50% {
+
+        transform: translateY(-5rem);
+        border-radius: 0;
+        background-color: darkcyan;
+    
+    }
+
+    75% {
+        transform: translateY(0rem) rotate(180deg);
+        border-radius: 0;
+        background-color: white;
+
+    }
+
+    100% {
+        transform: translateY(0rem) rotate(0deg);
+        border-radius: 50%;
+        background-color: darkcyan;
+    }
+
+}
+
+@keyframes background {
+
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: white;
+
+    }
+    50% {
+        background-color: white;
+
+    }
+
+    75% {
+        background-color: black;
+    }
+
+    100% {
+        background-color: white;
+    }
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    animation: background 2s infinite cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+
+.animation {
+    border-radius: 50%;
+    background-color: darkcyan;
+    width: 100px;
+    height: 100px;
+    animation: animation 2s infinite cubic-bezier(0.215, 0.610, 0.355, 1);
+
+}
